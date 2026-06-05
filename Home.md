@@ -2,8 +2,6 @@ Welcome to the ShapeshifterTCG-Privacy-and-Security wiki!
 
 # Privacy and Security
 
-If you need further support, you may email me at barnelks@gmail.com
-
 Last updated: June 4, 2026
 
 ## Short Version
